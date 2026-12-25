@@ -1,8 +1,9 @@
 # Louis Vuitton — LV Trainer Sneaker | "COURT TO CULTURE" (SS26 Menswear Campaign)
 
-A complete streetwear & Gen Z marketing campaign blueprint centered on the **Louis Vuitton LV Trainer Sneaker** (Monogram Denim & Green Calf Leather edition, retailing at **₹1,39,000** in India) as a cultural anchor of the **Spring-Summer 2026 Menswear** push under **Pharrell Williams**.
+> **🌐 Live Website:** **[https://rahulkolase25-bit.github.io/lv-trainer-ss26-campaign/](https://rahulkolase25-bit.github.io/lv-trainer-ss26-campaign/)**  
+> *Open the hosted interactive campaign hub directly in your browser — featuring STP perceptual map, 7Ps mix, AIDA funnel, Keller CBBE pyramid, Cialdini principles, SWOT, Gen Z personas, 30-day calendar, copy studio, ROI simulator & UTM builder.*
 
-> **Interactive Campaign Deck:** Open [`index.html`](./index.html) directly in any browser to explore the editorial launch microsite, switch between Gen Z personas, filter the 30-day drop calendar, copy ready-to-post social/ad scripts, and inspect the illustrative **₹1.2 Cr** India launch budget split.
+A complete streetwear & Gen Z marketing campaign blueprint centered on the **Louis Vuitton LV Trainer Sneaker** (Monogram Denim & Green Calf Leather edition, retailing at **₹1,39,000** in India) as a cultural anchor of the **Spring-Summer 2026 Menswear** push under **Pharrell Williams**.
 
 ![LV Trainer SS26 — Court to Culture Hero](./assets/lv-trainer-hero.jpg)
 
