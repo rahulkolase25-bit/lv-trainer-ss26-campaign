@@ -47,7 +47,8 @@ lv-trainer-ss26-campaign/
 ├── 01-strategy/
 │   ├── campaign-brief.md                      # Concept, SMART goals, messaging pillars & Maison guardrails
 │   ├── genz-personas-and-culture.md           # 3 Gen Z / streetwear buyer personas & cultural touchpoints
-│   └── competitive-positioning.md             # Luxury-sneaker landscape, resale halo & objection framing
+│   ├── competitive-positioning.md             # Luxury-sneaker landscape, resale halo & objection framing
+│   └── marketing-frameworks.md                # STP, 7Ps luxury mix, AIDA funnel, Keller CBBE & Cialdini principles
 ├── 02-channels-and-content/
 │   ├── drop-calendar-30-days.md               # 30-day drop calendar (Seed → Reveal → Street Proof → Convert)
 │   ├── social-scripts-and-lookbooks.md        # 5 Reels/Shorts scripts, carousels, captions & styling briefs
